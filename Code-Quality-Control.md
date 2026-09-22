@@ -12,7 +12,7 @@ We're not overly picky, but please follow the Python PEP8 standards we want to a
 
 ## pre-commit
 
-This repository uses pre-commit to verify that most of our code standards are automatically enforced. To install the pre-commit hooks, [install pre-commit](https://pre-commit.com/#install) and then the hooks with:
+This repository uses pre-commit to verify that most of our code standards are automatically enforced. To install the pre-commit hooks, [install pre-commit](https://pre-commit.com/#install) (preferably into your venv) and then the hooks with:
 
 ```bash
 pre-commit install
